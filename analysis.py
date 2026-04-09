@@ -378,6 +378,8 @@ def main():
     print("\n=== STAT TESTS ===")
     for name, res in stats_results.items():
         print(name, res)
+    
+    print("Analysis completed. Charts saved in output/")
 
 
 if __name__ == "__main__":
