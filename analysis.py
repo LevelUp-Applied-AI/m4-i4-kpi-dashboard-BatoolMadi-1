@@ -132,7 +132,7 @@ def compute_kpis(data_dict):
     # -----------------------------
     order_values = df.groupby("order_id")["revenue"].sum()
     avg_order_value = order_values.mean()
-
+    print(f"Average Order Value: ${avg_order_value:.2f}")
     # -----------------------------
     # KPI 5 — Revenue by Category
     # -----------------------------
