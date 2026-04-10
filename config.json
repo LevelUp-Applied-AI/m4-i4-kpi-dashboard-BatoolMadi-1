@@ -1,0 +1,14 @@
+{
+  "avg_order_value": {
+    "green": 120,
+    "yellow": 100
+  },
+  "monthly_revenue": {
+    "green": 4000,
+    "yellow": 2500
+  },
+  "weekly_orders": {
+    "green": 40,
+    "yellow": 25
+  }
+}
