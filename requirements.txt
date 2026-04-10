@@ -7,3 +7,4 @@ statsmodels
 sqlalchemy
 psycopg2-binary
 pytest
+plotly>=5.0.0
